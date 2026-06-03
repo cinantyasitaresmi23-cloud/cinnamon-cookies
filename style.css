@@ -1,0 +1,253 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fdf7f2;
+    color: #4a3f35;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 50px 20px 30px;
+}
+
+h1 {
+    color: #b67352;
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #6e5a4d;
+    font-size: 15px;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* PRODUK GRID */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* CARD */
+.product-card {
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    color: #b67352;
+    margin: 15px 0 5px;
+    padding: 0 15px;
+}
+
+.price {
+    font-weight: 600;
+    color: #8c5c43;
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    color: #6e5a4d;
+    font-size: 14px;
+    padding: 0 15px;
+    margin-bottom: 18px;
+}
+
+/* TOMBOL BELI */
+.btn-beli {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 12px 20px;
+    background: #d9a68b;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.btn-beli:hover {
+    background: #c68a70;
+}
+
+/* STYLE UNTUK HALAMAN CHECKOUT */
+.checkout-container {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.checkout-box {
+    background: #fff;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.checkout-box h2 {
+    text-align: center;
+    color: #b67352;
+    margin-bottom: 10px;
+}
+
+.checkout-box p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.checkout-box label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.checkout-box input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #e0d2c6;
+    border-radius: 10px;
+}
+
+.product-info {
+    background: #f7efe9;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.total {
+    font-size: 20px;
+    font-weight: bold;
+    color: #b67352;
+    margin-top: 10px;
+}
+
+/* TOMBOL CHECKOUT */
+.btn-checkout {
+    width: 100%;
+    border: none;
+    padding: 14px;
+    background: #d9a68b;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+.btn-checkout:hover {
+    background: #c68a70;
+}
+
+/* LINK KEMBALI */
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #8c5c43;
+    text-decoration: none;
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-card img {
+        height: 220px;
+    }
+}
+
+/* INFO KONTAK */
+.contact-section {
+    margin-top: 70px;
+    padding: 60px 20px;
+    background: #f7efe9;
+}
+
+.contact-container {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+.contact-container h2 {
+    color: #b67352;
+    margin-bottom: 10px;
+}
+
+.contact-container p {
+    color: #6e5a4d;
+    margin-bottom: 30px;
+}
+
+.contact-list {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.contact-item {
+    background: white;
+    padding: 20px;
+    width: 220px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #4a3f35;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.contact-item:hover {
+    transform: translateY(-5px);
+}
+
+.contact-item span {
+    color: #8c5c43;
+    font-size: 14px;
+}
